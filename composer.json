@@ -1,7 +1,7 @@
 {
     "name": "netgen/nghybridworkshop",
-    "description": "Extension demonstrating hybrid approach in eZ Publish 5.",
-    "type": "ezpublish-legacy-extension",
+    "description": "Extension demonstrating hybrid approach in eZ Publish 5. Official Community Project: usable with Exponential 6 after review; not yet in the App Store.",
+    "type": "exponential-extension",
     "license": "GPL-2.0",
     "authors": [
         {
@@ -14,6 +14,7 @@
         "ezsystems/ezpublish-legacy-installer": "*"
     },
     "extra": {
+        "exponential": { "status": "community" },
         "ezpublish-legacy-extension-name": "nghybridworkshop"
     }
 }
